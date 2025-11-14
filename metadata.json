@@ -1,0 +1,5 @@
+{
+  "name": "Versão Final - Moto Rotas",
+  "description": "Um planejador de viagens inteligente para motociclistas que calcula a rota ideal, custos de pedágio e um plano de reabastecimento detalhado com base na autonomia e capacidade do tanque da motocicleta, usando a API Gemini com Google Search grounding para dados em tempo real.",
+  "requestFramePermissions": []
+}

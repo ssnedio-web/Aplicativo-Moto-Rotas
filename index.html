@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moto Rotas | Planejador de Viagens para Motociclistas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Great+Vibes&family=Square+Peg&display=swap" rel="stylesheet">
+    <style>
+        /* Cores Personalizadas */
+        .bg-azul-del-rey { background-color: #192C5E; } /* Azul Del Rey (Navy/Royal Blue) */
+        .hover\:bg-azul-del-rey-dark:hover { background-color: #0E1D3F; }
+        .text-vermelho-vinho { color: #800020; } /* Vermelho Vinho (Burgundy) */
+        .border-vermelho-vinho { border-color: #800020; }
+        .focus\:ring-vermelho-vinho:focus {
+            --tw-ring-color: #800020;
+        }
+        .focus\:border-vermelho-vinho:focus {
+            --tw-border-opacity: 1;
+            border-color: #800020;
+        }
+        .border-t-vermelho-vinho { border-top-color: #800020; }
+
+        /* Estilo para garantir que o contêiner não cause CLS */
+        .result-container {
+            min-height: 200px;
+            transition: all 0.3s ease-in-out;
+        }
+
+        /* Fontes Personalizadas */
+        .font-title {
+            font-family: 'Black Ops One', sans-serif;
+        }
+        .font-script {
+            font-family: 'Great Vibes', cursive;
+        }
+        .font-square-peg {
+            font-family: 'Square Peg', cursive;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.553.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
